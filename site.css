@@ -1438,3 +1438,10 @@ footer .ft-col a{background-position:left 0 bottom 9px}
 /* one section heading size across the whole site: 62px desktop, 30px phones */
 main section h2:not(.h3),main .a-band h2,main .c-5 > h2,main .c-4 > h2,main .c-6 > h2,main .logo-band h2{font-size:clamp(30px,3.7vw,56px) !important;line-height:1.06}
 @media (max-width:700px){main section h2:not(.h3),main .a-band h2,main .c-5 > h2,main .c-4 > h2,main .c-6 > h2,main .logo-band h2{font-size:30px !important;line-height:1.08}}
+
+/* contact details: slightly smaller, email always on one line; label stacks above the value when the column is narrow */
+main[data-page="contact"] .specs{container-type:inline-size}
+main[data-page="contact"] .specs dd{font-size:15px;overflow-wrap:normal}
+main[data-page="contact"] .specs > div:first-child dd{white-space:nowrap}
+main[data-page="contact"] .specs > div{grid-template-columns:110px 1fr;gap:16px}
+@container (max-width:380px){main[data-page="contact"] .specs > div{grid-template-columns:1fr;gap:4px}}
