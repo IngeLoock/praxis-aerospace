@@ -1416,3 +1416,6 @@ linear-gradient(var(--c),var(--c)) right bottom/var(--l) 1.5px no-repeat,linear-
 footer .ft-col h4,footer .ft-col summary h4{font-size:17px;line-height:1.4}
 footer .ft-contact .ft-big{font-size:17px;font-weight:500;font-stretch:100%;line-height:1.6}
 footer .ft-contact .ft-c p{font-size:17px;line-height:1.6}
+
+/* footer arc: flatter and dimmer so text over it reads clearly */
+.ft-sky::after{left:-130% !important;right:-130% !important;height:380vw !important;border-top-color:rgba(124,214,255,.3) !important;box-shadow:0 -14px 70px rgba(92,198,255,.12),inset 0 40px 120px rgba(43,120,190,.1) !important}
