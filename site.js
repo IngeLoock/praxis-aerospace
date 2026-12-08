@@ -158,14 +158,14 @@
       var w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null), n, last = null;
       while ((n = w.nextNode())) if (/\S/.test(n.nodeValue)) last = n;
       if (!last || el.textContent.trim().split(/\s+/).length < 4) return;
-      var before = last.nodeValue; last.nodeValue = last.nodeValue.replace(/\s+(\S+)\s*$/, ' $1'); if (el.scrollWidth > el.clientWidth + 1) last.nodeValue = before;
+      var before = last.nodeValue; last.nodeValue = last.nodeValue.replace(/\s+(\S+)\s*$/, ' $1'); el.style.overflowWrap = 'normal'; if (el.scrollWidth > el.clientWidth + 1) last.nodeValue = before; el.style.overflowWrap = '';
     });
   }
 
   // once the webfont has loaded, undo any join that no longer fits its box
   function refit() {
     $$('main h1,main h2,main h3,main h4,main p,main li,main dd,main figcaption b,main summary').forEach(function (el) {
-      if (el.scrollWidth <= el.clientWidth + 1) return;
+      el.style.overflowWrap = 'normal'; var fits = el.scrollWidth <= el.clientWidth + 1; el.style.overflowWrap = ''; if (fits) return;
       var w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null), n, last = null;
       while ((n = w.nextNode())) if (/\S/.test(n.nodeValue)) last = n;
       if (last && last.nodeValue.indexOf('\u00a0') > -1) last.nodeValue = last.nodeValue.replace(/\u00a0(\S+)\s*$/, ' $1');

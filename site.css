@@ -1434,3 +1434,7 @@ footer .ft-col a{background-position:left 0 bottom 9px}
 /* home page on phones: every section heading the same size as the stage headings */
 @media (max-width:700px){main[data-page="home"] section h2{font-size:30px !important;line-height:1.08}}
 @media (max-width:700px){main[data-page="home"] .head-row{flex-wrap:wrap}main[data-page="home"] .head-row > h2{flex:1 1 100%;max-width:none}}
+
+/* one section heading size across the whole site: 62px desktop, 30px phones */
+main section h2:not(.h3),main .a-band h2,main .c-5 > h2,main .c-4 > h2,main .c-6 > h2,main .logo-band h2{font-size:clamp(30px,3.7vw,56px) !important;line-height:1.06}
+@media (max-width:700px){main section h2:not(.h3),main .a-band h2,main .c-5 > h2,main .c-4 > h2,main .c-6 > h2,main .logo-band h2{font-size:30px !important;line-height:1.08}}
