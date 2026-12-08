@@ -145,7 +145,7 @@
       var n = nameOf(a.getAttribute('href'));
       if (n === page || (n === 'projects' && page.indexOf('project-') === 0)) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
     });
-    orphans(main); tabs(main); rails(main); mrails(main); autoRails(main); refit(); fx(main); markers(main); storyPics(main); autoplay(main); more(main); filters(main); forms(main); sharpen(main);
+    clock(); orphans(main); tabs(main); rails(main); mrails(main); autoRails(main); refit(); fx(main); markers(main); storyPics(main); autoplay(main); more(main); filters(main); forms(main); sharpen(main);
     if ($('.ascent', main)) ascent($('.ascent', main));
     if ($('.astra-hero canvas', main)) sim($('.astra-hero canvas', main));
     headTick();
